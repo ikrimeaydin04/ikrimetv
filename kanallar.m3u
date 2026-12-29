@@ -1,37 +1,35 @@
 #EXTM3U
 #EXTINF:0 type="stream" channelId="3097" name="bein1" group="SPOR", bein1
 https://cp11.adabmedia.com/hls2/bein1.m3u8
+#EXTINF:0 type="stream" channelId="3097" name="bein1" group="SPOR", deneme
+http://65.108.239.207/bsfamily/index.m3u8
 #EXTINF:0 type="stream" channelId="4009" name="Sinema Komedi" group="SİNEMA", Sinema Komedi
 http://65.108.239.207/sinemakomedi/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="Tabii TV" group="DİZİ", Tabii TV
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8
+#EXTINF:0 type="stream" channelId="1303" name="FX" group="DİZİ" tvg-country="TR", FX
+https://saran-live.ercdn.net/fx/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="Varzesh TV" group="SPOR", Varzesh TV
 https://cp11.adabmedia.com/hls2/varzeshtest.m3u8
 #EXTINF:0 type="stream" channelId="2814" name="tv3" group="SPOR", tv3
 https://cp11.adabmedia.com/hls2/tv3test.m3u8
+#EXTINF:0 type="stream" channelId="-1" name="Film Screen" group="SİNEMA", Film Screen
+https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
+#EXTINF:0 type="stream" channelId="-1" name="Persiana sport" group="SPOR", Persiana sport
+https://cp11.adabmedia.com/hls2/persiana.m3u8
 #EXTINF:0 type="stream" channelId="2001" name="Action" group="SİNEMA", Action
 https://ctcst.impresents.workers.dev/50341.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="Action 2" group="SİNEMA", Action 2
 https://ctcst.impresents.workers.dev/50534.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="Action 3" group="SİNEMA", Action 3
 https://ctcst.impresents.workers.dev/50554.m3u8
-#EXTINF:0 type="stream" channelId="-1" name="ALICE 1" group="SİNEMA", ALICE 1
-https://ctcst.impresents.workers.dev/50675.m3u8
-#EXTINF:0 type="stream" channelId="-1" name="ALICE 2" group="SİNEMA", ALICE 2
-https://ctcst.impresents.workers.dev/50676.m3u8
-#EXTINF:0 type="stream" channelId="-1" name="ALICE 3" group="SİNEMA", ALICE 3
-https://ctcst.impresents.workers.dev/50677.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="ANTONIO BANDERAS" group="SİNEMA", ANTONIO BANDERAS
 https://ctcst.impresents.workers.dev/50726.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="BOLLYWOOD 2" group="SİNEMA", BOLLYWOOD 2
 https://ctcst.impresents.workers.dev/50786.m3u8
-#EXTINF:0 type="stream" channelId="-1" name="BS STARS" group="SİNEMA", BS STARS
-http://65.108.239.207/bsstars/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
 #EXTINF:0 type="stream" channelId="-1" name="CEHENNEM MELEKLERI" group="SİNEMA", CEHENNEM MELEKLERI
 https://ctcst.impresents.workers.dev/50678.m3u8
-#EXTINF:0 type="stream" channelId="3658" name="Epic Drama" group="SİNEMA", Epic Drama
-http://65.108.239.207/bspremier1/index.m3u8
-#EXTINF:0 type="stream" channelId="-1" name="Film Screen" group="SİNEMA", Film Screen
+#EXTINF:0 type="stream" channelId="-1" name="Film Screen" group="SİNEMA", Max Animasyon
 http://65.108.239.207/bsfamily/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="Hint Filmleri" group="SİNEMA", Hint Filmleri
 https://ctcst.impresents.workers.dev/50392.m3u8
@@ -97,10 +95,6 @@ https://ctcst.impresents.workers.dev/50471.m3u8
 https://ctcst.impresents.workers.dev/50953.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="YIRTICI 2" group="SİNEMA", YIRTICI 2
 https://ctcst.impresents.workers.dev/50948.m3u8
-#EXTINF:0 type="stream" channelId="-1" name="Film Screen" group="SİNEMA", Film Screen
-https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
-#EXTINF:0 type="stream" channelId="1303" name="FX" group="DİZİ" tvg-country="TR", FX
-https://saran-live.ercdn.net/fx/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="Viasat Epic Drama" group="DİZİ" tvg-country="UK", Viasat Epic Drama
 http://195.189.60.253/118/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="Dizi International HD" group="DİZİ", Dizi International HD
@@ -111,28 +105,10 @@ https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="ayas sport" group="SPOR", ayas sport
 https://cp11.adabmedia.com/hls2/sport.m3u8
-#EXTINF:0 type="stream" channelId="3192" name="Bbc Earth" group="BELGESEL", Bbc Earth
-https://viptine.site/2/vavoo.php?hls=22284968562a623d1b95b4
-#EXTINF:0 type="stream" channelId="-1" name="Destination Nature" group="BELGESEL", Destination Nature
-https://d2cl8wi5f8zf1j.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-0ay35jkybhd8m/DestinationNature_FR.m3u8
-#EXTINF:0 type="stream" channelId="57" name="Discovery" group="BELGESEL", Discovery
-https://viptine.site/2/vavoo.php?hls=4017734592f45fd8456678
-#EXTINF:0 type="stream" channelId="59" name="Discovery ID" group="BELGESEL", Discovery ID
-https://viptine.site/2/vavoo.php?hls=20954040600611bde9e160
 #EXTINF:0 type="stream" channelId="978" name="DMAX" group="BELGESEL" tvg-country="TR", DMAX
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
-#EXTINF:0 type="stream" channelId="-1" name="Investigation Discovery Europe" group="BELGESEL" tvg-country="US", Investigation Discovery Europe
-http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
 #EXTINF:0 type="stream" channelId="2035" name="Love Nature" group="BELGESEL" tvg-country="CA", Love Nature
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
-#EXTINF:0 type="stream" channelId="56" name="Natgeo" group="BELGESEL", Natgeo
-https://viptine.site/2/vavoo.php?hls=1960546091bcaf052d3800
-#EXTINF:0 type="stream" channelId="164" name="Natgeowild" group="BELGESEL", Natgeowild
-https://viptine.site/2/vavoo.php?hls=1519237116daf8e783a22b
-#EXTINF:0 type="stream" channelId="-1" name="Nature Time" group="BELGESEL", Nature Time
-https://amg00090-blueantmedia-naturetime-samsungfr-yakbf.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungfr/playlist.m3u8
-#EXTINF:0 type="stream" channelId="166" name="Viasathistory" group="BELGESEL", Viasathistory
-https://viptine.site/2/vavoo.php?hls=10982410761d6faced1faa
 #EXTINF:0 type="stream" channelId="-1" name="beIN Sports English 2" group="beIN SPORTS INTERNATIONAL" tvg-country="QA", beIN Sports English 2
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
 #EXTINF:0 type="stream" channelId="-1" name="beIN SPORTS XTRA" group="beIN SPORTS INTERNATIONAL" tvg-country="US", beIN SPORTS XTRA
@@ -171,7 +147,5 @@ http://live.tabitv.workers.dev/?ID=tabii%20Spor%204
 http://live.tabitv.workers.dev/?ID=tabii%20Spor%205
 #EXTINF:0 type="stream" channelId="-1" name="Tabii Spor 6" group="SPOR", Tabii Spor 6
 http://live.tabitv.workers.dev/?ID=tabii%20Spor%206
-#EXTINF:0 type="stream" channelId="-1" name="Persiana sport" group="SPOR", Persiana sport
-https://cp11.adabmedia.com/hls2/persiana.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="Playturka Film" group="VOD SİNEMA", Playturka Film
 https://p.playturka.space/videos/e4J4yPA/playlist_min.m3u8?token=qeg1ZHZ-u9hgRQz1toFWVQ
