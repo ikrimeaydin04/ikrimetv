@@ -1,10 +1,18 @@
 #EXTM3U
 #EXTINF:0 type="stream" channelId="3097" name="bein1" group="SPOR", bein1
 https://cp11.adabmedia.com/hls2/bein1.m3u8
-#EXTINF:0 type="stream" channelId="3097" name="https://beinsports.com.tr/svg/layout/logo-header.svg" group="SPOR", Max Animasyon
+#EXTINF:0 type="stream" channelId="-1" name="Sinema Komedi 2" group="SİNEMA", MaxTürk
+http://65.108.239.207/bsturk/index.m3u8
+#EXTINF:0 type="stream" channelId="4013" name="Sinema Yerli" group="SİNEMA", Sinema Yerli
+http://65.108.239.207/sinemayerli/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" name="https://beinsports.com.tr/svg/layout/logo-header.svg" group="SPOR", Max Animasyon
 http://65.108.239.207/bsfamily/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" name="Sinema Tv 2" group="SİNEMA", Sinema Tv 2
+http://65.108.239.207/sinema2/index.m3u8
 #EXTINF:0 type="stream" channelId="4009" name="Sinema Komedi" group="SİNEMA", Sinema Komedi
 http://65.108.239.207/sinemakomedi/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" name="ayas sport" group="SPOR", Ayas Sport
+https://cp11.adabmedia.com/hls2/sport.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="Tabii TV" group="DİZİ", Tabii TV
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8
 #EXTINF:0 type="stream" channelId="1303" name="FX" group="DİZİ" tvg-country="TR", FX
@@ -63,8 +71,6 @@ https://ctcst.impresents.workers.dev/50960.m3u8
 https://ctcst.impresents.workers.dev/50961.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="PREMIUM 6" group="SİNEMA", PREMIUM 6
 https://ctcst.impresents.workers.dev/51036.m3u8
-#EXTINF:0 type="stream" channelId="4002" name="Sinema 1001" group="SİNEMA", Sinema 1001
-http://65.108.239.207/sinema1001/index.m3u8
 #EXTINF:0 type="stream" channelId="4016" name="Sinema 1002" group="SİNEMA", Sinema 1002
 http://65.108.239.207/sinema1002/index.m3u8
 #EXTINF:0 type="stream" channelId="4007" name="Sinema Aile" group="SİNEMA", Sinema Aile
@@ -75,12 +81,6 @@ http://65.108.239.207/bsaction1/index.m3u8
 http://65.108.239.207/sinemaaksiyon/index.m3u8
 #EXTINF:0 type="stream" channelId="4010" name="Sinema Aksiyon 2" group="SİNEMA", Sinema Aksiyon 2
 http://65.108.239.207/sinemaaksiyon2/index.m3u8
-#EXTINF:0 type="stream" channelId="4011" name="Sinema Komedi 2" group="SİNEMA", Sinema Komedi 2
-http://65.108.239.207/bsturk/index.m3u8
-#EXTINF:0 type="stream" channelId="-1" name="Sinema Tv 2" group="SİNEMA", Sinema Tv 2
-http://65.108.239.207/sinema2/index.m3u8
-#EXTINF:0 type="stream" channelId="4013" name="Sinema Yerli" group="SİNEMA", Sinema Yerli
-http://65.108.239.207/sinemayerli/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="Steven Seagal" group="SİNEMA", Steven Seagal
 https://ctcst.impresents.workers.dev/50730.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="TERMINATOR" group="SİNEMA", TERMINATOR
@@ -99,12 +99,10 @@ https://ctcst.impresents.workers.dev/50948.m3u8
 http://195.189.60.253/118/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="Dizi International HD" group="DİZİ", Dizi International HD
 https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8
-#EXTINF:0 type="stream" channelId="-1" name="Dizi TV" group="DİZİ", Dizi TV
+#EXTINF:0 type="stream" channelId="-1" name="Dizi TV" group="DİZİ", Dizi TV TRT
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="SDM TV" group="DİZİ", SDM TV
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
-#EXTINF:0 type="stream" channelId="-1" name="ayas sport" group="SPOR", ayas sport
-https://cp11.adabmedia.com/hls2/sport.m3u8
 #EXTINF:0 type="stream" channelId="978" name="DMAX" group="BELGESEL" tvg-country="TR", DMAX
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
 #EXTINF:0 type="stream" channelId="2035" name="Love Nature" group="BELGESEL" tvg-country="CA", Love Nature
@@ -119,10 +117,6 @@ https://bein-esp-xumo.amagi.tv/playlist.m3u8
 http://65.108.239.207/bsaction1/index.m3u8
 #EXTINF:0 type="stream" channelId="3116" name="Bein Movies Family HD" group="beIN MOVIES", Bein Movies Family HD
 http://65.108.239.207/bsfamily/index.m3u8
-#EXTINF:0 type="stream" channelId="3106" name="Bein Movies Premiere HD" group="beIN MOVIES", Bein Movies Premiere HD
-http://65.108.239.207/bspremier1/index.m3u8
-#EXTINF:0 type="stream" channelId="3110" name="Bein Movies Stars HD" group="beIN MOVIES", Bein Movies Stars HD
-http://65.108.239.207/bsstars/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
 #EXTINF:0 type="stream" channelId="3118" name="Bein Movies Turk HD" group="beIN MOVIES", Bein Movies Turk HD
 http://65.108.239.207/bsturk/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" name="Bein Series 1 HD" group="beIN SERIES", Bein Series 1 HD
