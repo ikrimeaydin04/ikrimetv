@@ -311,6 +311,21 @@ http://live.tabitv.workers.dev/?ID=tabii%20Spor%204
 http://live.tabitv.workers.dev/?ID=tabii%20Spor%205
 #EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="Tabii Spor 6" tvg-chno="906" group-title="SPOR" content-type="live" ikrime-id="orbit:public:Tabii Spor 6" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Tabii Spor 6
 http://live.tabitv.workers.dev/?ID=tabii%20Spor%206
+#EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="tv3" tvg-chno="907" group-title="SPOR" content-type="live" ikrime-id="orbit:public:tv3" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",tv3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 AyasLive/1.0
+https://cp11.adabmedia.com/hls2/tv3test.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="Varzesh TV" tvg-chno="908" group-title="SPOR" content-type="live" ikrime-id="orbit:public:Varzesh TV" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Varzesh TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 AyasLive/1.0
+https://cp11.adabmedia.com/hls2/varzeshtest.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="bein1" tvg-chno="909" group-title="SPOR" content-type="live" ikrime-id="orbit:public:bein1" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",bein1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 AyasLive/1.0
+https://cp11.adabmedia.com/hls2/bein1.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="Persiana sport" tvg-chno="910" group-title="SPOR" content-type="live" ikrime-id="orbit:public:Persiana sport" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Persiana sport
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 AyasLive/1.0
+https://cp11.adabmedia.com/hls2/persiana.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="ayas sport" tvg-chno="911" group-title="SPOR" content-type="live" ikrime-id="orbit:public:ayas sport" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",ayas sport
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 AyasLive/1.0
+https://cp11.adabmedia.com/hls2/sport.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="Playturka Film" tvg-chno="1000" group-title="VOD SİNEMA" content-type="movie" ikrime-id="orbit:public:Playturka Film" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Playturka Film
 #IKRIME-BACKUP:{"url": "https://p.playturka.space/videos/e4J4yPA/playlist_min.m3u8", "options": []}
 https://p.playturka.space/videos/e4J4yPA/playlist_min.m3u8?token=qeg1ZHZ-u9hgRQz1toFWVQ
