@@ -1,0 +1,316 @@
+#EXTM3U x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz"
+# IKRIME TKGS V1.0 - custom channel numbering; IKRIME-BACKUP is a custom comment, not a standard M3U feature.
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-logo="" tvg-name="TRT 1" tvg-chno="1" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:TRT 1" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",TRT 1
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="ATV.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="ATV" tvg-chno="2" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:ATV" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",ATV
+http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
+#EXTINF:-1 tvg-id="KanalD.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="Kanal D" tvg-chno="3" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:Kanal D" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Kanal D
+#IKRIME-BACKUP:{"url":"https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web","options":[]}
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+#EXTINF:-1 tvg-id="ShowTV.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="Show TV" tvg-chno="4" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:Show TV" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Show TV
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="Star TV" tvg-chno="5" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:Star TV" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Star TV
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
+#EXTINF:-1 tvg-id="NOW.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="NOW" tvg-chno="6" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:NOW" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",NOW
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+#EXTINF:-1 tvg-id="TV8.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="TV8" tvg-chno="7" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:TV8" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",TV8
+https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
+#EXTINF:-1 tvg-id="TRT2.tr" tvg-logo="" tvg-name="TRT 2" tvg-chno="8" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:TRT 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",TRT 2
+https://tv-trt2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="Kanal7.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="Kanal 7" tvg-chno="9" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:Kanal 7" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Kanal 7
+https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
+#EXTINF:-1 tvg-id="Teve2 " tvg-logo="" tvg-name="TV2" tvg-chno="10" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:TV2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",TV2
+https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2.m3u8
+#EXTINF:-1 tvg-id="A2TV.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="A2TV" tvg-chno="11" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:A2TV" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",A2TV
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
+#EXTINF:-1 tvg-id="360.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="360" tvg-chno="12" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:360" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",360
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
+#EXTINF:-1 tvg-id="BeyazTV.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="Beyaz TV" tvg-chno="13" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:Beyaz TV" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Beyaz TV
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
+#EXTINF:-1 tvg-id="CNBCe.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="CNBC-e" tvg-chno="14" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:CNBC-e" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",CNBC-e
+https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
+#EXTINF:-1 tvg-id="TV4.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="TV 4" tvg-chno="15" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:TV 4" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",TV 4
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
+#EXTINF:-1 tvg-id="TRTTurk.tr" tvg-logo="" tvg-name="TRT Türk" tvg-chno="16" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:TRT Türk" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",TRT Türk
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTAvaz.tr" tvg-logo="" tvg-name="TRT Avaz" tvg-chno="17" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:TRT Avaz" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",TRT Avaz
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="EuroD.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="Euro D" tvg-chno="18" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:Euro D" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Euro D
+#IKRIME-BACKUP:{"url":"https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/track_4_1000/playlist.m3u8","options":[]}
+https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
+#EXTINF:-1 tvg-id="EuroStar.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="EuroStar" tvg-chno="19" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:EuroStar" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",EuroStar
+https://parsa-tv.ya267961.workers.dev/Euro-Star
+#EXTINF:-1 tvg-id="ShowTurk.tr" tvg-logo="" tvg-country="TR" tvg-language="tur;bul" tvg-name="Show Turk" tvg-chno="20" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:Show Turk" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Show Turk
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
+#EXTINF:-1 tvg-id="Kanal7Avrupa.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="Kanal 7 Avrupa" tvg-chno="21" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:Kanal 7 Avrupa" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Kanal 7 Avrupa
+https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
+#EXTINF:-1 tvg-id="MeltemTV.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="Meltem TV" tvg-chno="22" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:Meltem TV" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Meltem TV
+https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
+#EXTINF:-1 tvg-id="BiKanal.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="Bi Kanal" tvg-chno="23" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:Bi Kanal" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Bi Kanal
+https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
+#EXTINF:-1 tvg-id="Cine1.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="Cine 1" tvg-chno="24" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:Cine 1" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Cine 1
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+#EXTINF:-1 tvg-id="TRTGenc.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="TRT Genc" tvg-chno="25" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:TRT Genc" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",TRT Genc
+https://tv-trtgenc.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="TRT" tvg-chno="26" group-title="ULUSAL TV" content-type="live" ikrime-id="orbit:public:TRT" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",TRT
+https://kl9mr2vxw7nq5py1sh4tj3gb6.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Action" tvg-chno="100" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Action" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Action
+https://ctcst.impresents.workers.dev/50341.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Action 2" tvg-chno="101" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Action 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Action 2
+https://ctcst.impresents.workers.dev/50534.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Action 3" tvg-chno="102" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Action 3" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Action 3
+https://ctcst.impresents.workers.dev/50554.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="ALICE 1" tvg-chno="103" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:ALICE 1" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",ALICE 1
+https://ctcst.impresents.workers.dev/50675.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="ALICE 2" tvg-chno="104" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:ALICE 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",ALICE 2
+https://ctcst.impresents.workers.dev/50676.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="ALICE 3" tvg-chno="105" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:ALICE 3" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",ALICE 3
+https://ctcst.impresents.workers.dev/50677.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="ANTONIO BANDERAS" tvg-chno="106" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:ANTONIO BANDERAS" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",ANTONIO BANDERAS
+https://ctcst.impresents.workers.dev/50726.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="BOLLYWOOD 2" tvg-chno="107" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:BOLLYWOOD 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",BOLLYWOOD 2
+https://ctcst.impresents.workers.dev/50786.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="BOYKA" tvg-chno="108" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:BOYKA" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",BOYKA
+https://ctcst.impresents.workers.dev/50718.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="BRUS LEE" tvg-chno="109" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:BRUS LEE" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",BRUS LEE
+https://ctcst.impresents.workers.dev/50734.m3u8
+#EXTINF:-1 tvg-id="70" tvg-logo="" tvg-name="BS BOX OFFİCE 1" tvg-chno="110" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:BS BOX OFFİCE 1" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",BS BOX OFFİCE 1
+http://65.108.239.207/box1/index.m3u8
+#EXTINF:-1 tvg-id="69" tvg-logo="" tvg-name="BS BOX OFFİCE 2" tvg-chno="111" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:BS BOX OFFİCE 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",BS BOX OFFİCE 2
+http://65.108.239.207/box2/index.m3u8
+#EXTINF:-1 tvg-id="68" tvg-logo="" tvg-name="BS BOX OFFİCE 3" tvg-chno="112" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:BS BOX OFFİCE 3" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",BS BOX OFFİCE 3
+http://65.108.239.207/box3/index.m3u8
+#EXTINF:-1 tvg-id="72" tvg-logo="" tvg-name="BS STARS" tvg-chno="113" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:BS STARS" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",BS STARS
+http://65.108.239.207/bsstars/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+#EXTINF:-1 tvg-logo="" tvg-name="CEHENNEM MELEKLERI" tvg-chno="114" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:CEHENNEM MELEKLERI" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",CEHENNEM MELEKLERI
+https://ctcst.impresents.workers.dev/50678.m3u8
+#EXTINF:-1 tvg-id="epicdrama" tvg-logo="" tvg-name="Epic Drama" tvg-chno="115" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Epic Drama" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Epic Drama
+http://65.108.239.207/bspremier1/index.m3u8
+#EXTINF:-1 tvg-id="filmscreen" tvg-logo="" tvg-name="Film Screen" tvg-chno="116" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Film Screen" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Film Screen
+http://65.108.239.207/bsfamily/index.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="GODZILLA" tvg-chno="117" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:GODZILLA" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",GODZILLA
+https://ctcst.impresents.workers.dev/50749.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Hint Filmleri" tvg-chno="118" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Hint Filmleri" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Hint Filmleri
+https://ctcst.impresents.workers.dev/50392.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Hint Filmleri 2" tvg-chno="119" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Hint Filmleri 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Hint Filmleri 2
+https://ctcst.impresents.workers.dev/50892.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Hint Filmleri 3" tvg-chno="120" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Hint Filmleri 3" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Hint Filmleri 3
+https://ctcst.impresents.workers.dev/50893.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Hint Filmleri 4" tvg-chno="121" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Hint Filmleri 4" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Hint Filmleri 4
+https://ctcst.impresents.workers.dev/50894.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Hint Filmleri 5" tvg-chno="122" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Hint Filmleri 5" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Hint Filmleri 5
+https://ctcst.impresents.workers.dev/50895.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Hint Filmleri 6" tvg-chno="123" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Hint Filmleri 6" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Hint Filmleri 6
+https://ctcst.impresents.workers.dev/50897.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Hızlı ve Öfkeli 1" tvg-chno="124" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Hızlı ve Öfkeli 1" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Hızlı ve Öfkeli 1
+https://ctcst.impresents.workers.dev/50715.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Hızlı ve Öfkeli 2" tvg-chno="125" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Hızlı ve Öfkeli 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Hızlı ve Öfkeli 2
+https://ctcst.impresents.workers.dev/50716.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="IP MAN" tvg-chno="126" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:IP MAN" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",IP MAN
+https://ctcst.impresents.workers.dev/50754.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="JET LEE" tvg-chno="127" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:JET LEE" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",JET LEE
+https://ctcst.impresents.workers.dev/50750.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="John Wick" tvg-chno="128" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:John Wick" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",John Wick
+https://ctcst.impresents.workers.dev/50520.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="John Wick 2" tvg-chno="129" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:John Wick 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",John Wick 2
+https://ctcst.impresents.workers.dev/50733.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Kemal Sunal 1" tvg-chno="130" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Kemal Sunal 1" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Kemal Sunal 1
+https://ctcst.impresents.workers.dev/50433.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Kemal Sunal 2" tvg-chno="131" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Kemal Sunal 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Kemal Sunal 2
+https://ctcst.impresents.workers.dev/50432.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Kemal Sunal 3" tvg-chno="132" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Kemal Sunal 3" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Kemal Sunal 3
+https://ctcst.impresents.workers.dev/50563.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Kemal Sunal 4" tvg-chno="133" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Kemal Sunal 4" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Kemal Sunal 4
+https://ctcst.impresents.workers.dev/48695.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="MARVEL" tvg-chno="134" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:MARVEL" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",MARVEL
+https://ctcst.impresents.workers.dev/50783.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="MARVEL 2" tvg-chno="135" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:MARVEL 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",MARVEL 2
+https://ctcst.impresents.workers.dev/50784.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="MARVEL 3" tvg-chno="136" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:MARVEL 3" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",MARVEL 3
+https://ctcst.impresents.workers.dev/50785.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="MARVEL 4" tvg-chno="137" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:MARVEL 4" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",MARVEL 4
+https://ctcst.impresents.workers.dev/50943.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="MARVEL 5" tvg-chno="138" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:MARVEL 5" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",MARVEL 5
+https://ctcst.impresents.workers.dev/50944.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="MARVEL 6" tvg-chno="139" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:MARVEL 6" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",MARVEL 6
+https://ctcst.impresents.workers.dev/50945.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="MATRIX" tvg-chno="140" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:MATRIX" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",MATRIX
+https://ctcst.impresents.workers.dev/50680.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="MORTAL COMBAT" tvg-chno="141" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:MORTAL COMBAT" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",MORTAL COMBAT
+https://ctcst.impresents.workers.dev/50722.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Ölüm Yarışı" tvg-chno="142" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Ölüm Yarışı" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Ölüm Yarışı
+https://ctcst.impresents.workers.dev/50691.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="ÖRUMCEK ADAM" tvg-chno="143" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:ÖRUMCEK ADAM" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",ÖRUMCEK ADAM
+https://ctcst.impresents.workers.dev/50782.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="PREMIUM 1" tvg-chno="144" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:PREMIUM 1" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",PREMIUM 1
+https://ctcst.impresents.workers.dev/50732.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="PREMIUM 2" tvg-chno="145" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:PREMIUM 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",PREMIUM 2
+https://ctcst.impresents.workers.dev/50740.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="PREMIUM 3" tvg-chno="146" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:PREMIUM 3" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",PREMIUM 3
+https://ctcst.impresents.workers.dev/50955.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="PREMIUM 4" tvg-chno="147" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:PREMIUM 4" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",PREMIUM 4
+https://ctcst.impresents.workers.dev/50960.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="PREMIUM 5" tvg-chno="148" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:PREMIUM 5" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",PREMIUM 5
+https://ctcst.impresents.workers.dev/50961.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="PREMIUM 6" tvg-chno="149" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:PREMIUM 6" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",PREMIUM 6
+https://ctcst.impresents.workers.dev/51036.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="RAMBO" tvg-chno="150" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:RAMBO" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",RAMBO
+https://ctcst.impresents.workers.dev/50690.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="ROCKY" tvg-chno="151" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:ROCKY" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",ROCKY
+https://ctcst.impresents.workers.dev/50714.m3u8
+#EXTINF:-1 tvg-id="SabanTV.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="Saban TV" tvg-chno="152" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Saban TV" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Saban TV
+#EXTVLCOPT:http-referrer=https://www.sabantv.net/
+https://radyotelekomtv.com/player/m3u8/f602c115ad39b05b388785cd07bb0027/f602c115ad39b05b388785cd07bb0027.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Şener Şen" tvg-chno="153" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Şener Şen" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Şener Şen
+https://ctcst.impresents.workers.dev/50564.m3u8
+#EXTINF:-1 tvg-id="5" tvg-logo="" tvg-name="Sinema 1001" tvg-chno="154" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Sinema 1001" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Sinema 1001
+http://65.108.239.207/sinema1001/index.m3u8
+#EXTINF:-1 tvg-id="5" tvg-logo="" tvg-name="Sinema 1002" tvg-chno="155" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Sinema 1002" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Sinema 1002
+http://65.108.239.207/sinema1002/index.m3u8
+#EXTINF:-1 tvg-id="4" tvg-logo="" tvg-name="Sinema Aile" tvg-chno="156" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Sinema Aile" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Sinema Aile
+http://65.108.239.207/sinemaaile/index.m3u8
+#EXTINF:-1 tvg-id="sinemaaile2" tvg-logo="" tvg-name="Sinema Aile 2" tvg-chno="157" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Sinema Aile 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Sinema Aile 2
+http://65.108.239.207/bsaction1/index.m3u8
+#EXTINF:-1 tvg-id="2" tvg-logo="" tvg-name="Sinema Aksiyon" tvg-chno="158" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Sinema Aksiyon" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Sinema Aksiyon
+http://65.108.239.207/sinemaaksiyon/index.m3u8
+#EXTINF:-1 tvg-id="sinemaaksiyon2" tvg-logo="" tvg-name="Sinema Aksiyon 2" tvg-chno="159" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Sinema Aksiyon 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Sinema Aksiyon 2
+http://65.108.239.207/sinemaaksiyon2/index.m3u8
+#EXTINF:-1 tvg-id="6" tvg-logo="" tvg-name="Sinema Komedi" tvg-chno="160" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Sinema Komedi" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Sinema Komedi
+http://65.108.239.207/sinemakomedi/index.m3u8
+#EXTINF:-1 tvg-id="sinemakomedi2" tvg-logo="" tvg-name="Sinema Komedi 2" tvg-chno="161" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Sinema Komedi 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Sinema Komedi 2
+http://65.108.239.207/bsturk/index.m3u8
+#EXTINF:-1 tvg-id="1" tvg-logo="" tvg-name="Sinema Tv 2" tvg-chno="162" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Sinema Tv 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Sinema Tv 2
+http://65.108.239.207/sinema2/index.m3u8
+#EXTINF:-1 tvg-id="3" tvg-logo="" tvg-name="Sinema Yerli" tvg-chno="163" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Sinema Yerli" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Sinema Yerli
+http://65.108.239.207/sinemayerli/index.m3u8
+#EXTINF:-1 tvg-id="STARTAir.ru" tvg-logo="" tvg-country="RU" tvg-language="rus;tur" tvg-name="START Air" tvg-chno="164" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:START Air" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",START Air
+http://176.118.197.101/START_AIR/index.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Steven Seagal" tvg-chno="165" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Steven Seagal" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Steven Seagal
+https://ctcst.impresents.workers.dev/50730.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="TERMINATOR" tvg-chno="166" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:TERMINATOR" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",TERMINATOR
+https://ctcst.impresents.workers.dev/50738.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="TRANSFORMER 1" tvg-chno="167" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:TRANSFORMER 1" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",TRANSFORMER 1
+https://ctcst.impresents.workers.dev/50723.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="TRANSFORMER 2" tvg-chno="168" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:TRANSFORMER 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",TRANSFORMER 2
+https://ctcst.impresents.workers.dev/50724.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="TURKIYE" tvg-chno="169" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:TURKIYE" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",TURKIYE
+https://ctcst.impresents.workers.dev/50471.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Universal" tvg-chno="170" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Universal" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Universal
+https://ctcst.impresents.workers.dev/50953.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="VAN DAMME" tvg-chno="171" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:VAN DAMME" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",VAN DAMME
+https://ctcst.impresents.workers.dev/50713.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="VAN DAMME 2" tvg-chno="172" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:VAN DAMME 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",VAN DAMME 2
+https://ctcst.impresents.workers.dev/50739.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="YIRTICI 2" tvg-chno="173" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:YIRTICI 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",YIRTICI 2
+https://ctcst.impresents.workers.dev/50948.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="Film Screen" tvg-chno="174" group-title="SİNEMA" content-type="live" ikrime-id="orbit:public:Film Screen" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Film Screen
+https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Cennet Mahallesi" tvg-chno="200" group-title="DİZİ" content-type="live" ikrime-id="orbit:public:Cennet Mahallesi" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Cennet Mahallesi
+https://ctcst.impresents.workers.dev/50489.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Cennet Mahallesi 2" tvg-chno="201" group-title="DİZİ" content-type="live" ikrime-id="orbit:public:Cennet Mahallesi 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Cennet Mahallesi 2
+https://ctcst.impresents.workers.dev/50501.m3u8
+#EXTINF:-1 tvg-id="FX.tr" tvg-logo="" tvg-country="TR" tvg-language="tur;eng" tvg-name="FX" tvg-chno="202" group-title="DİZİ" content-type="live" ikrime-id="orbit:public:FX" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",FX
+https://saran-live.ercdn.net/fx/index.m3u8
+#EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-logo="" tvg-country="TR" tvg-language="sqi;tur;spa" tvg-name="Kanal D Drama" tvg-chno="203" group-title="DİZİ" content-type="live" ikrime-id="orbit:public:Kanal D Drama" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Kanal D Drama
+http://38.250.174.39:8199/play/a03r/index.m3u8
+#EXTINF:-1 tvg-id="NTVSeries.ru" tvg-logo="" tvg-country="RU" tvg-language="rus;tur" tvg-name="NTV Series" tvg-chno="204" group-title="DİZİ" content-type="live" ikrime-id="orbit:public:NTV Series" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",NTV Series
+https://cdn.ntv.ru/th_serial/playlist.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="Roman Havasi" tvg-chno="205" group-title="DİZİ" content-type="live" ikrime-id="orbit:public:Roman Havasi" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Roman Havasi
+https://ctcst.impresents.workers.dev/50490.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="SQUID GAME 1" tvg-chno="206" group-title="DİZİ" content-type="live" ikrime-id="orbit:public:SQUID GAME 1" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",SQUID GAME 1
+https://ctcst.impresents.workers.dev/50667.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="SQUID GAME 2" tvg-chno="207" group-title="DİZİ" content-type="live" ikrime-id="orbit:public:SQUID GAME 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",SQUID GAME 2
+https://ctcst.impresents.workers.dev/50673.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="SQUID GAME 3" tvg-chno="208" group-title="DİZİ" content-type="live" ikrime-id="orbit:public:SQUID GAME 3" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",SQUID GAME 3
+https://ctcst.impresents.workers.dev/50674.m3u8
+#EXTINF:-1 tvg-id="ViasatEpicDrama.uk" tvg-logo="" tvg-country="UK" tvg-language="cze;eng;hun;pol;ron;tur;rus" tvg-name="Viasat Epic Drama" tvg-chno="209" group-title="DİZİ" content-type="live" ikrime-id="orbit:public:Viasat Epic Drama" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Viasat Epic Drama
+http://195.189.60.253/118/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="Dizi International HD" tvg-chno="210" group-title="DİZİ" content-type="live" ikrime-id="orbit:public:Dizi International HD" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Dizi International HD
+https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="Dizi TV" tvg-chno="211" group-title="DİZİ" content-type="live" ikrime-id="orbit:public:Dizi TV" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Dizi TV
+https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="SDM TV" tvg-chno="212" group-title="DİZİ" content-type="live" ikrime-id="orbit:public:SDM TV" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",SDM TV
+https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="Tabii TV" tvg-chno="213" group-title="DİZİ" content-type="live" ikrime-id="orbit:public:Tabii TV" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Tabii TV
+https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8
+#EXTINF:-1 tvg-id="Bbc Earth" tvg-logo="" tvg-name="Bbc Earth" tvg-chno="300" group-title="BELGESEL" content-type="live" ikrime-id="orbit:public:Bbc Earth" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Bbc Earth
+https://viptine.site/2/vavoo.php?hls=22284968562a623d1b95b4
+#EXTINF:-1 tvg-logo="" tvg-name="Destination Nature" tvg-chno="301" group-title="BELGESEL" content-type="live" ikrime-id="orbit:public:Destination Nature" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Destination Nature
+https://d2cl8wi5f8zf1j.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-0ay35jkybhd8m/DestinationNature_FR.m3u8
+#EXTINF:-1 tvg-id="Discovery" tvg-logo="" tvg-name="Discovery" tvg-chno="302" group-title="BELGESEL" content-type="live" ikrime-id="orbit:public:Discovery" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Discovery
+https://viptine.site/2/vavoo.php?hls=4017734592f45fd8456678
+#EXTINF:-1 tvg-id="Discovery ID" tvg-logo="" tvg-name="Discovery ID" tvg-chno="303" group-title="BELGESEL" content-type="live" ikrime-id="orbit:public:Discovery ID" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Discovery ID
+https://viptine.site/2/vavoo.php?hls=20954040600611bde9e160
+#EXTINF:-1 tvg-id="DMAX.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="DMAX" tvg-chno="304" group-title="BELGESEL" content-type="live" ikrime-id="orbit:public:DMAX" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",DMAX
+#IKRIME-BACKUP:{"url":"https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7","options":[]}
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
+#EXTINF:-1 tvg-id="DocuScreen" tvg-logo="" tvg-name="DocuScreen" tvg-chno="305" group-title="BELGESEL" content-type="live" ikrime-id="orbit:public:DocuScreen" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",DocuScreen
+https://65.108.239.207/docubox/index.m3u8
+#EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us" tvg-logo="" tvg-country="US" tvg-language="eng;tur;bul;hun;ces;rus;ara;por" tvg-name="Investigation Discovery Europe" tvg-chno="306" group-title="BELGESEL" content-type="live" ikrime-id="orbit:public:Investigation Discovery Europe" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Investigation Discovery Europe
+http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-logo="" tvg-country="CA" tvg-language="eng;ron;ces;zho;tur;bul;hun;rus;spa" tvg-name="Love Nature" tvg-chno="307" group-title="BELGESEL" content-type="live" ikrime-id="orbit:public:Love Nature" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Love Nature
+#IKRIME-BACKUP:{"url":"https://viptine.site/2/vavoo.php?hls=259380083927b83aced3e1","options":[]}
+https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
+#EXTINF:-1 tvg-id="Natgeo" tvg-logo="" tvg-name="Natgeo" tvg-chno="308" group-title="BELGESEL" content-type="live" ikrime-id="orbit:public:Natgeo" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Natgeo
+https://viptine.site/2/vavoo.php?hls=1960546091bcaf052d3800
+#EXTINF:-1 tvg-id="Natgeowild" tvg-logo="" tvg-name="Natgeowild" tvg-chno="309" group-title="BELGESEL" content-type="live" ikrime-id="orbit:public:Natgeowild" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Natgeowild
+https://viptine.site/2/vavoo.php?hls=1519237116daf8e783a22b
+#EXTINF:-1 tvg-logo="" tvg-name="Nature Time" tvg-chno="310" group-title="BELGESEL" content-type="live" ikrime-id="orbit:public:Nature Time" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Nature Time
+https://amg00090-blueantmedia-naturetime-samsungfr-yakbf.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungfr/playlist.m3u8
+#EXTINF:-1 tvg-id="PatiTV.tr" tvg-logo="" tvg-country="TR" tvg-language="tur" tvg-name="Pati TV" tvg-chno="311" group-title="BELGESEL" content-type="live" ikrime-id="orbit:public:Pati TV" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Pati TV
+https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
+#EXTINF:-1 tvg-logo="" tvg-name="TLC" tvg-chno="312" group-title="BELGESEL" content-type="live" ikrime-id="orbit:public:TLC" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",TLC
+https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469
+#EXTINF:-1 tvg-id="TRTBelgesel.tr" tvg-logo="" tvg-name="TRT Belgesel" tvg-chno="313" group-title="BELGESEL" content-type="live" ikrime-id="orbit:public:TRT Belgesel" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",TRT Belgesel
+https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="Viasathistory" tvg-logo="" tvg-name="Viasathistory" tvg-chno="314" group-title="BELGESEL" content-type="live" ikrime-id="orbit:public:Viasathistory" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Viasathistory
+#IKRIME-BACKUP:{"url":"https://viptine.site/2/vavoo.php?hls=1335130209de4b92f31496","options":[]}
+https://viptine.site/2/vavoo.php?hls=10982410761d6faced1faa
+#EXTINF:-1 tvg-id="beINSportsEnglish2.qa" tvg-logo="" tvg-country="QA" tvg-language="eng" tvg-name="beIN Sports English 2" tvg-chno="511" group-title="beIN SPORTS INTERNATIONAL" content-type="live" ikrime-id="orbit:public:beIN Sports English 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",beIN Sports English 2
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
+#EXTINF:-1 tvg-id="beINSPORTSXTRA.us" tvg-logo="" tvg-country="US" tvg-language="eng" tvg-name="beIN SPORTS XTRA" tvg-chno="513" group-title="beIN SPORTS INTERNATIONAL" content-type="live" ikrime-id="orbit:public:beIN SPORTS XTRA" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",beIN SPORTS XTRA
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="beINSPORTSXTRA.us" tvg-logo="" tvg-country="US" tvg-language="eng" tvg-name="beIN SPORTS XTRA (US)" tvg-chno="523" group-title="beIN SPORTS INTERNATIONAL" content-type="live" ikrime-id="orbit:public:beIN SPORTS XTRA (US)" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",beIN SPORTS XTRA (US)
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us" tvg-logo="" tvg-country="US" tvg-language="eng;spa" tvg-name="beIN SPORTS XTRA en Espanol" tvg-chno="524" group-title="beIN SPORTS INTERNATIONAL" content-type="live" ikrime-id="orbit:public:beIN SPORTS XTRA en Espanol" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",beIN SPORTS XTRA en Espanol
+https://bein-esp-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us" tvg-logo="" tvg-country="US" tvg-language="eng;spa" tvg-name="beIN SPORTS XTRA en Espanol (US)" tvg-chno="525" group-title="beIN SPORTS INTERNATIONAL" content-type="live" ikrime-id="orbit:public:beIN SPORTS XTRA en Espanol (US)" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",beIN SPORTS XTRA en Espanol (US)
+https://bein-esp-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="sinemaaile2" tvg-logo="" tvg-name="Bein Movies Action HD" tvg-chno="604" group-title="beIN MOVIES" content-type="live" ikrime-id="orbit:public:Bein Movies Action HD" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Bein Movies Action HD
+http://65.108.239.207/bsaction1/index.m3u8
+#EXTINF:-1 tvg-id="filmscreen" tvg-logo="" tvg-name="Bein Movies Family HD" tvg-chno="605" group-title="beIN MOVIES" content-type="live" ikrime-id="orbit:public:Bein Movies Family HD" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Bein Movies Family HD
+http://65.108.239.207/bsfamily/index.m3u8
+#EXTINF:-1 tvg-id="epicdrama" tvg-logo="" tvg-name="Bein Movies Premiere HD" tvg-chno="606" group-title="beIN MOVIES" content-type="live" ikrime-id="orbit:public:Bein Movies Premiere HD" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Bein Movies Premiere HD
+http://65.108.239.207/bspremier1/index.m3u8
+#EXTINF:-1 tvg-id="72" tvg-logo="" tvg-name="Bein Movies Stars HD" tvg-chno="607" group-title="beIN MOVIES" content-type="live" ikrime-id="orbit:public:Bein Movies Stars HD" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Bein Movies Stars HD
+http://65.108.239.207/bsstars/index.m3u8?token=WbvG4CpE9S4KI8vmXLtsQw&tms=1771162595
+#EXTINF:-1 tvg-id="sinemakomedi2" tvg-logo="" tvg-name="Bein Movies Turk HD" tvg-chno="608" group-title="beIN MOVIES" content-type="live" ikrime-id="orbit:public:Bein Movies Turk HD" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Bein Movies Turk HD
+http://65.108.239.207/bsturk/index.m3u8
+#EXTINF:-1 tvg-id="73" tvg-logo="" tvg-name="Bein Series 1 HD" tvg-chno="702" group-title="beIN SERIES" content-type="live" ikrime-id="orbit:public:Bein Series 1 HD" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Bein Series 1 HD
+http://65.108.239.207/bsseries1/index.m3u8
+#EXTINF:-1 tvg-id="73" tvg-logo="" tvg-name="Bein Series 2 HD" tvg-chno="704" group-title="beIN SERIES" content-type="live" ikrime-id="orbit:public:Bein Series 2 HD" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Bein Series 2 HD
+http://65.108.239.207/bsseries2/index.m3u8
+#EXTINF:-1 tvg-id="73" tvg-logo="" tvg-name="Bein Series 3 HD" tvg-chno="705" group-title="beIN SERIES" content-type="live" ikrime-id="orbit:public:Bein Series 3 HD" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Bein Series 3 HD
+http://65.108.239.207/bsseries3/index.m3u8
+#EXTINF:-1 tvg-id="73" tvg-logo="" tvg-name="Bein Series 4 HD" tvg-chno="706" group-title="beIN SERIES" content-type="live" ikrime-id="orbit:public:Bein Series 4 HD" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Bein Series 4 HD
+http://65.108.239.207/bsseries4/index.m3u8
+#EXTINF:-1 tvg-id="73" tvg-logo="" tvg-name="Bein Series HD" tvg-chno="707" group-title="beIN SERIES" content-type="live" ikrime-id="orbit:public:Bein Series HD" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Bein Series HD
+#IKRIME-BACKUP:{"url":"http://65.108.239.207/bsseries2/index.m3u8","options":[]}
+#IKRIME-BACKUP:{"url":"http://65.108.239.207/bsseries3/index.m3u8","options":[]}
+#IKRIME-BACKUP:{"url":"http://65.108.239.207/bsseries4/index.m3u8","options":[]}
+http://65.108.239.207/bsseries1/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="Tabii Spor 1" tvg-chno="901" group-title="SPOR" content-type="live" ikrime-id="orbit:public:Tabii Spor 1" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Tabii Spor 1
+http://live.tabitv.workers.dev/?ID=tabii%20Spor%201
+#EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="Tabii Spor 2" tvg-chno="902" group-title="SPOR" content-type="live" ikrime-id="orbit:public:Tabii Spor 2" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Tabii Spor 2
+http://live.tabitv.workers.dev/?ID=tabii%20Spor%202
+#EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="Tabii Spor 3" tvg-chno="903" group-title="SPOR" content-type="live" ikrime-id="orbit:public:Tabii Spor 3" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Tabii Spor 3
+http://live.tabitv.workers.dev/?ID=tabii%20Spor%203
+#EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="Tabii Spor 4" tvg-chno="904" group-title="SPOR" content-type="live" ikrime-id="orbit:public:Tabii Spor 4" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Tabii Spor 4
+http://live.tabitv.workers.dev/?ID=tabii%20Spor%204
+#EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="Tabii Spor 5" tvg-chno="905" group-title="SPOR" content-type="live" ikrime-id="orbit:public:Tabii Spor 5" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Tabii Spor 5
+http://live.tabitv.workers.dev/?ID=tabii%20Spor%205
+#EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="Tabii Spor 6" tvg-chno="906" group-title="SPOR" content-type="live" ikrime-id="orbit:public:Tabii Spor 6" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Tabii Spor 6
+http://live.tabitv.workers.dev/?ID=tabii%20Spor%206
+#EXTINF:-1 tvg-id="" tvg-logo="" tvg-name="Playturka Film" tvg-chno="1000" group-title="VOD SİNEMA" content-type="movie" ikrime-id="orbit:public:Playturka Film" ikrime-role="primary" ikrime-engine="auto" ikrime-favorite="1",Playturka Film
+#IKRIME-BACKUP:{"url": "https://p.playturka.space/videos/e4J4yPA/playlist_min.m3u8", "options": []}
+https://p.playturka.space/videos/e4J4yPA/playlist_min.m3u8?token=qeg1ZHZ-u9hgRQz1toFWVQ
